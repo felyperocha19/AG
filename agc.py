@@ -45,10 +45,7 @@ def executar_ag(funcao_objetivo, dimensoes, li, ls,
 
             #avalia a taxa de cruzamento
             if np.random.rand() < pc:
-                if np.random.randint(0, 2) == 0:#faz um sorteio para saber qual cruzamento fazer
-                    f1, f2 = cr.cruzamento_aritmetico(pai1, pai2)
-                else:
-                    f1, f2 = cr.cruzamento_simples(pai1, pai2)
+                f1, f2 = cr.cruzamento_simples(pai1, pai2)
             else:#copia os dois selecionados para a nova lista
                 f1, f2 = np.copy(pai1), np.copy(pai2)
             

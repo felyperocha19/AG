@@ -10,7 +10,7 @@ import selecao as sl
 
 def executar_ag_diversidade(funcao_objetivo, dimensoes, li, ls,
                             pop_tam=50, pc=0.8, pm=0.05,
-                            k_torneio=3, taxa_restart=0.1,
+                            k_torneio=3, taxa_restart=0.05,
                             lim_estagnacao=15):
 
     max_fes = 10000 * dimensoes
